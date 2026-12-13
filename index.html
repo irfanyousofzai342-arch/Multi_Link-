@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Multi Link — چټک، ثابت او نامحدود انټرنېټ په کابل، افغانستان کې.">
+<meta name="theme-color" content="#071b43">
+<title>Multi Link | Internet Service Provider</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800&display=swap');
+:root{--navy:#071b43;--blue:#0879d8;--cyan:#16c7ee;--gold:#ffd52a;--ink:#10213e;--muted:#64748b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f8ff;color:var(--ink);font-family:'Noto Sans Arabic',Tahoma,sans-serif;line-height:1.8}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+header{background:rgba(5,22,57,.97);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 8px 30px #06163735}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{direction:ltr;display:flex;align-items:center;gap:10px;font-family:Orbitron,sans-serif;font-size:clamp(20px,3vw,29px);font-weight:800;letter-spacing:-1px}
+.brand-mark{width:42px;height:42px;border:2px solid var(--cyan);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px}
+.brand span:last-child{color:var(--gold)}.brand small{display:block;font:10px Arial;color:#b8d8ff;letter-spacing:1px;margin-top:-5px}
+nav{display:flex;gap:24px;align-items:center;font-size:14px;color:#dceaff}nav a:hover{color:var(--gold)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:800;transition:.25s}
+.nav-cta,.btn-gold{background:var(--gold);color:#10234a}.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px #0002}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 15% 25%,#0b78bd 0,transparent 32%),radial-gradient(circle at 85% 70%,#0d4c9e 0,transparent 35%),linear-gradient(135deg,#061633,#09285c 60%,#04132f);color:#fff;padding:88px 0 78px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #4fdcff25;border-radius:50%;width:430px;height:430px;left:-150px;top:-210px}.hero:after{width:600px;height:600px;left:auto;right:-280px;top:170px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;position:relative;z-index:1}
+.eyebrow{display:inline-block;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px;direction:ltr}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.12;margin:15px 0 18px;direction:ltr;text-align:right;font-family:Orbitron,'Noto Sans Arabic',sans-serif}
+h1 em{font-style:normal;color:var(--gold)}.hero p{font-size:18px;color:#d4e7ff;max-width:620px;margin:0 0 27px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-blue{background:#087fe0;color:#fff;border:1px solid #0f0101}.btn-outline{border:1px solid #8dbbe9;color:#fff}
+.signal{height:280px;display:grid;place-items:center;position:relative}
+.signal-core{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#0c8de7,#052b66);border:1px solid #6be4ff;box-shadow:0 0 0 18px #22bdf31a,0 0 70px #11bfff70;font-size:88px}
+.ring{position:absolute;border:1px solid #55d9ff66;border-radius:50%;width:260px;height:260px}.ring.two{width:320px;height:320px;border-style:dashed;opacity:.6}
+.stats{background:#fff;box-shadow:0 12px 35px #173e7212;border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);margin-top:-28px;position:relative;z-index:2;padding:22px;gap:12px}
+.stat{text-align:center;border-left:1px solid #e6edf7}.stat:last-child{border:0}.stat strong{display:block;color:var(--blue);font-size:18px}.stat span{font-size:13px;color:var(--muted)}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(27px,4vw,39px);margin:7px 0;color:var(--navy)}.section-head p{margin:0;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.feature{background:#fff;padding:25px 18px;border-radius:17px;text-align:center;border:1px solid #e7effa;box-shadow:0 8px 24px #173e7208}.feature-icon{width:55px;height:55px;border-radius:16px;margin:0 auto 13px;display:grid;place-items:center;background:#e8f6ff;color:#087bd5;font-size:27px}.feature h3{margin:0 0 5px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:13px}
+.packages{background:linear-gradient(180deg,#eaf4ff,#f7faff)}.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.package{background:#fff;border:1px solid #dceafa;border-radius:18px;padding:22px;text-align:center;box-shadow:0 10px 28px #0a37700b;transition:.25s}
+.package:hover{transform:translateY(-5px);box-shadow:0 15px 32px #0a37701c}.speed{font:800 34px Orbitron,sans-serif;color:var(--blue);direction:ltr}.unit{font-size:14px;color:var(--muted);direction:ltr}.price{font-size:25px;font-weight:900;color:var(--navy);margin:7px 0 14px}.price small{font-size:13px;color:var(--muted)}
+.package .btn{width:100%;font-size:13px;padding:9px 12px}.package-note{font-size:13px;color:var(--muted);text-align:center;margin:22px auto 0;max-width:800px}
+.plan-label{display:inline-block;border-radius:30px;padding:5px 13px;background:#e9f5ff;color:#0874c7;font-weight:800;font-size:12px;margin-bottom:8px}
+.install{background:#fff8d9;border:1px solid #ffeb9b;padding:16px 20px;border-radius:14px;text-align:center;margin-top:25px;font-weight:700;color:#6e5200}
+.contact{background:linear-gradient(135deg,#061633,#0a3473);color:#fff}.contact h2{color:#fff}.contact .section-head p{color:#c4dcf7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{background:#ffffff0c;border:1px solid #ffffff24;border-radius:18px;padding:24px}.contact-card h3{margin:0 0 16px;color:var(--gold)}
+.number-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #ffffff20}.number-row:last-child{border:0}.number{font:700 18px Arial;direction:ltr;color:#fff}.actions{display:flex;gap:8px;flex-wrap:wrap}.mini{font-size:12px;padding:7px 12px;border-radius:20px;font-weight:800}.wa{background:#18c76b;color:#fff}.call{background:#e8f3ff;color:#07316c}
+.address{color:#d6e8ff}.address strong{display:block;color:#fff;font-size:19px;margin-bottom:8px}
+footer{background:#04112a;color:#b6cbe6;text-align:center;padding:22px;font-size:13px}footer b{color:var(--gold);direction:ltr;display:inline-block}
+@media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero-actions{justify-content:center}.signal{height:220px}.signal-core{width:145px;height:145px;font-size:68px}.ring{width:210px;height:210px}.ring.two{width:260px;height:260px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border:0}.features{grid-template-columns:repeat(2,1fr)}.package-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.nav{height:66px}.nav-cta{padding:8px 13px;font-size:12px}.hero{padding:62px 0 65px}.hero p{font-size:15px}.stats{padding:16px 10px}.stat strong{font-size:15px}.stat span{font-size:11px}section{padding:56px 0}.features,.package-grid,.contact-grid{grid-template-columns:1fr}.feature{padding:20px}.number-row{align-items:flex-start;flex-direction:column}.number{font-size:17px}}
+
+.lang-admin{display:flex;align-items:center;gap:8px}
+.lang-admin select,.admin-trigger{border:1px solid #6da9df;background:#09285c;color:#fff;border-radius:20px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
+.admin-trigger{background:var(--gold);color:#10234a;font-weight:900}
+.admin-panel{position:fixed;inset:0;background:#04112acc;z-index:99;display:none;align-items:center;justify-content:center;padding:16px}
+.admin-panel.show{display:flex}
+.admin-box{width:min(760px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:20px;padding:22px;color:#10213e;box-shadow:0 20px 70px #0005}
+.admin-box h2{margin-top:0}.admin-box input,.admin-box select{width:100%;padding:11px;border:1px solid #cbd8e8;border-radius:10px;margin:5px 0 12px;font:inherit}
+.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-btn{border:0;border-radius:20px;padding:9px 15px;background:#0879d8;color:#fff;font-weight:800;cursor:pointer}.admin-btn.danger{background:#c0392b}.admin-btn.secondary{background:#64748b}
+.admin-package{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #e5edf7;padding:10px 0}
+.admin-package small{display:block;color:#64748b}
+.admin-note{font-size:13px;color:#64748b;background:#eef6ff;padding:10px;border-radius:10px}
+@media(max-width:800px){.lang-admin{gap:5px}.lang-admin select,.admin-trigger{padding:7px 9px;font-size:11px}}
+
+
+/* Language control stays visible on desktop, tablet and mobile */
+.lang-admin{display:flex!important;align-items:center;gap:8px;flex-shrink:0}
+#languageSelect{display:block!important;min-width:112px;max-width:150px;background:#09285c;color:#fff;border:1px solid #6da9df;border-radius:22px;padding:9px 12px;font:700 13px 'Noto Sans Arabic',Tahoma,sans-serif}
+#languageSelect option{background:#fff;color:#10213e}
+@media(max-width:800px){
+  .nav{height:auto;min-height:66px;padding:9px 0;flex-wrap:wrap;gap:8px}
+  .brand{font-size:19px;gap:7px}
+  .brand-mark{width:36px;height:36px;font-size:21px}
+  .lang-admin{margin-inline-start:auto;gap:6px}
+  #languageSelect{min-width:92px;width:auto;max-width:115px;padding:8px 7px;font-size:12px}
+  .admin-trigger{padding:8px 10px;font-size:11px}
+}
+@media(max-width:360px){
+  .brand{font-size:16px}
+  .brand-mark{width:32px;height:32px}
+  #languageSelect{min-width:82px;max-width:95px;font-size:11px}
+}
+
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home"><span class="brand-mark">M</span><span>Multi <span>Link</span><small>LINKS YOU TO THE WORLD</small></span></a>
+  <nav><a href="#home">کورپاڼه</a><a href="#services">زموږ خدمتونه</a><a href="#packages">د انټرنېټ بستې</a><a href="#contact">اړیکه</a></nav>
+  <div class="lang-admin"><select id="languageSelect" aria-label="Choose language" title="ژبه وټاکئ / انتخاب زبان / Select language"><option value="ps">پښتو</option><option value="fa">دری</option><option value="en">English</option></select><button class="admin-trigger" id="openAdmin">Admin</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <span class="eyebrow">INTERNET SERVICE PROVIDER</span>
+    <h1>Multi <em>Link</em><br><span style="font-size:.58em;letter-spacing:0">نامحدود وای‌فای</span></h1>
+    <p>له Multi Link سره تل آنلاین اوسئ! چټک، ثابت او باوري انټرنېټ د کور، دفتر، زده‌کړو، ویډیوګانو او آنلاین لوبو لپاره.</p>
+    <div class="hero-actions"><a class="btn btn-gold" href="https://wa.me/93785202238?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AF%20Multi%20Link%20%D8%A7%D9%86%D9%BC%D8%B1%D9%86%D9%BC%20%D9%BE%D9%87%20%D8%A7%DA%93%D9%87%20%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%20%D8%B1%D8%A7%DA%A9%DA%93%D8%A6." target="_blank" rel="noopener">WhatsApp پیغام واستوئ</a><a class="btn btn-outline" href="#packages">بستې وګورئ ↓</a></div>
+  </div>
+  <div class="signal" aria-hidden="true"><div class="ring"></div><div class="ring two"></div><div class="signal-core">⌁</div></div>
+</div></section>
+<div class="container stats">
+ <div class="stat"><strong>24/7</strong><span>د اړیکې او خدمت ملاتړ</span></div>
+ <div class="stat"><strong>Unlimited</strong><span>نامحدود ډاونلوډ او اپلوډ*</span></div>
+ <div class="stat"><strong>Fast</strong><span>چټک انټرنېټ</span></div>
+ <div class="stat"><strong>Reliable</strong><span>ثابت اتصال</span></div>
+</div>
+<section id="services"><div class="container">
+ <div class="section-head"><span class="eyebrow">WHY MULTI LINK?</span><h2>ولې Multi Link غوره کړئ؟</h2><p>ستاسو د ورځنیو انټرنېټي اړتیاوو لپاره مناسب خدمتونه</p></div>
+ <div class="features">
+  <article class="feature"><div class="feature-icon">⚡</div><h3>لوړ سرعت</h3><p>د ورځني کار، زده‌کړو او تفریح لپاره چټک اتصال.</p></article>
+  <article class="feature"><div class="feature-icon">∞</div><h3>نامحدود استعمال</h3><p>د اعلان له مخې نامحدود ډاونلوډ او اپلوډ.</p></article>
+  <article class="feature"><div class="feature-icon">⌂</div><h3>د کور او دفتر لپاره</h3><p>د کورنۍ او کاري چاپېریال د انټرنېټ اړتیاوې.</p></article>
+  <article class="feature"><div class="feature-icon">◉</div><h3>پراخ پوښښ</h3><p>د خدمت د پوښښ او نصب د امکان لپاره اړیکه ونیسئ.</p></article>
+ </div>
+</div></section>
+<section class="packages" id="packages"><div class="container">
+ <div class="section-head"><span class="eyebrow">INTERNET PACKAGES</span><h2>زموږ د انټرنېټ بستې</h2><p>د بلاکونو او کورونو لپاره جلا بستې او قیمتونه</p></div>
+ <div class="section-head" style="margin:0 0 18px"><span class="plan-label">د بلاکونو او شهرکونو بستې</span><h3 style="margin:6px 0;color:#10213e">د بلاکونو لپاره ځانګړي قیمتونه</h3></div>
+ <div class="package-grid">
+  <article class="package"><div class="speed">1 <span class="unit">Mbps</span></div><div class="price">800 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%202Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  <article class="package"><div class="speed">2 <span class="unit">Mbps</span></div><div class="price">1300 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%204Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  <article class="package"><div class="speed">3 <span class="unit">Mbps</span></div><div class="price">1600 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%206Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  <article class="package"><div class="speed">4 <span class="unit">Mbps</span></div><div class="price">2000 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%208Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+ 
+ </div>
+ <div class="section-head" style="margin:34px 0 18px"><span class="plan-label">انفرادی بستی</span><h3 style="margin:6px 0;color:#10213e">د کورونو لپاره ځانګړي قیمتونه</h3></div>
+ <div class="package-grid">
+  <article class="package"><div class="speed">1 <span class="unit">Mbps</span></div><div class="price">1,200 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%203Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  <article class="package"><div class="speed">2 <span class="unit">Mbps</span></div><div class="price">2,000 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%205Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  <article class="package"><div class="speed">3 <span class="unit">Mbps</span></div><div class="price">2,500 <small>افغانۍ</small></div><a class="btn btn-blue" href="https://wa.me/93785202238?text=سلام،%20د%207Mbps%20بستې%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">دا بسته وغواړئ</a></article>
+  
+ </div>
+ <div class="install">د نصب فیس: ۵۰۰ افغانۍ —  د اعلانونو له مخې. د اوسنیو بیو او موجودیت په اړه له دفتر سره تایید وکړئ.</div>
+ <p class="package-note">یادونه: د بلاکونو او شهرکونو بستې له استوګنیزو کورونو سره جلا دي. د نصب، پوښښ او وروستیو شرایطو لپاره له Multi Link سره اړیکه ونیسئ.</p>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+ <div class="section-head"><span class="eyebrow">GET CONNECTED</span><h2>له موږ سره اړیکه ونیسئ</h2><p>د نوې وصلونې، بیو او تخنیکي معلوماتو لپاره زنګ یا WhatsApp وکړئ.</p></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>📞 د اړیکې شمېرې</h3>
+<div class="number-row"><span>د بیو او معلوماتو دفتر</span><span class="number">0788206206</span><div class="actions"><a class="mini wa" href="https://wa.me/+93788206206" target="_blank" rel="noopener">WhatsApp</a><a class="mini call" href="tel:0788206206">زنګ</a></div></div>
+ 
+  </div>
+  <div class="contact-card address"><h3>📍 زموږ پته</h3><strong>څلورلارې شهرک، سید جمال‌الدین افغان</strong><p>کابل، افغانستان</p><p>د انټرنېټ د پوښښ، نصب او موجودو بستو د معلومولو لپاره له موږ سره اړیکه ونیسئ.</p><a class="btn btn-gold" href="https://wa.me/93785202238?text=سلام،%20ستاسو%20د%20انټرنېټ%20خدمتونو%20په%20اړه%20معلومات%20غواړم." target="_blank" rel="noopener">همدا اوس پیغام واستوئ</a></div>
+ </div>
+ <h3>Web Diveloper Hag-E-Irfan Yousufzai</h3>
+</div></section>
+</main>
+
+<footer>© <span id="year">2026</span> <b>Multi Link</b> — Links You to the World. ټول حقونه خوندي دي.</footer>
+
+<div class="admin-panel" id="adminPanel" role="dialog" aria-modal="true" aria-label="Admin panel">
+ <div class="admin-box">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+   <h2 id="adminTitle">د اډمین برخه</h2><button class="admin-btn secondary" id="closeAdmin">✕</button>
+  </div>
+  <div id="adminLogin">
+   <p id="loginHelp">د اډمین پاسورډ دننه کړئ.</p>
+   <input id="adminPassword" type="password" placeholder="Password">
+   <div class="admin-actions"><button class="admin-btn" id="loginButton">ننوتل</button></div>
+   <p class="admin-note" id="securityNote">د اډمین برخه یوازې د مسؤل کس لپاره ده.</p>
+  </div>
+  <div id="adminDashboard" hidden>
+   <h3 id="packageManageTitle">د بستو مدیریت</h3>
+   <div id="adminPackageList"></div>
+   <h3 id="addPackageTitle">نوې بسته اضافه کړئ</h3>
+   <label id="speedLabel">سرعت (Mbps)</label><input id="newSpeed" type="number" min="1" placeholder="مثلاً 5">
+   <label id="priceLabel">بیه (افغانۍ)</label><input id="newPrice" type="number" min="0" placeholder="مثلاً 1500">
+   <label id="groupLabel">د بستې ډول</label><select id="newGroup"><option value="block">د بلاکونو او شهرکونو بستې</option><option value="home">انفرادي بستې</option></select>
+   <div class="admin-actions"><button class="admin-btn" id="addPackage">بسته اضافه کړئ</button><button class="admin-btn secondary" id="logoutAdmin">وتل</button></div>
+   <p class="admin-note" id="storageNote">بدلونونه په همدې براوزر کې ساتل کېږي (localStorage). د نورو خلکو لپاره د همغږۍ او خوندي اډمین حساب لپاره سرور/Database ضروري دی.</p>
+  </div>
+ </div>
+</div>
+<script>
+(() => {
+ const translations = {
+  fa: {
+   "کورپاڼه":"صفحه اصلی","زموږ خدمتونه":"خدمات ما","د انټرنېټ بستې":"بسته‌های اینترنت","اړیکه":"تماس",
+   "نامحدود وای‌فای":"وای‌فای نامحدود","له Multi Link سره تل آنلاین اوسئ! چټک، ثابت او باوري انټرنېټ د کور، دفتر، زده‌کړو، ویډیوګانو او آنلاین لوبو لپاره.":"با Multi Link همیشه آنلاین باشید! اینترنت سریع، پایدار و قابل اعتماد برای خانه، دفتر، آموزش، ویدیو و بازی‌های آنلاین.",
+   "WhatsApp پیغام واستوئ":"ارسال پیام واتساپ","بستې وګورئ ↓":"مشاهده بسته‌ها ↓","د اړیکې او خدمت ملاتړ":"پشتیبانی و خدمات","نامحدود ډاونلوډ او اپلوډ*":"دانلود و آپلود نامحدود*","چټک انټرنېټ":"اینترنت سریع","ثابت اتصال":"اتصال پایدار",
+   "ولې Multi Link غوره کړئ؟":"چرا Multi Link را انتخاب کنید؟","ستاسو د ورځنیو انټرنېټي اړتیاوو لپاره مناسب خدمتونه":"خدمات مناسب برای نیازهای روزمره اینترنتی شما",
+   "لوړ سرعت":"سرعت بالا","د ورځني کار، زده‌کړو او تفریح لپاره چټک اتصال.":"اتصال سریع برای کارهای روزانه، آموزش و سرگرمی.",
+   "نامحدود استعمال":"استفاده نامحدود","د اعلان له مخې نامحدود ډاونلوډ او اپلوډ.":"دانلود و آپلود نامحدود طبق اعلان.",
+   "د کور او دفتر لپاره":"برای خانه و دفتر","د کورنۍ او کاري چاپېریال د انټرنېټ اړتیاوې.":"نیازهای اینترنتی خانواده و محیط کاری.",
+   "پراخ پوښښ":"پوشش گسترده","د خدمت د پوښښ او نصب د امکان لپاره اړیکه ونیسئ.":"برای بررسی پوشش خدمات و امکان نصب تماس بگیرید.",
+   "زموږ د انټرنېټ بستې":"بسته‌های اینترنت ما","د بلاکونو او کورونو لپاره جلا بستې او قیمتونه":"بسته‌ها و قیمت‌های جداگانه برای بلاک‌ها و خانه‌ها",
+   "د بلاکونو او شهرکونو بستې":"بسته‌های بلاک‌ها و شهرک‌ها","د بلاکونو لپاره ځانګړي قیمتونه":"قیمت‌های ویژه برای بلاک‌ها",
+   "انفرادی بستی":"بسته‌های انفرادی","د کورونو لپاره ځانګړي قیمتونه":"قیمت‌های ویژه برای خانه‌ها",
+   "دا بسته وغواړئ":"درخواست این بسته","افغانۍ":"افغانی","د نصب فیس: ۵۰۰ افغانۍ —  د اعلانونو له مخې. د اوسنیو بیو او موجودیت په اړه له دفتر سره تایید وکړئ.":"هزینه نصب: ۵۰۰ افغانی — طبق اعلان. قیمت‌ها و موجودیت فعلی را با دفتر تأیید کنید.",
+   "یادونه: د بلاکونو او شهرکونو بستې له استوګنیزو کورونو سره جلا دي. د نصب، پوښښ او وروستیو شرایطو لپاره له Multi Link سره اړیکه ونیسئ.":"یادداشت: بسته‌های بلاک‌ها و شهرک‌ها با خانه‌های مسکونی جدا هستند. برای نصب، پوشش و شرایط تازه با Multi Link تماس بگیرید.",
+   "له موږ سره اړیکه ونیسئ":"با ما تماس بگیرید","د نوې وصلونې، بیو او تخنیکي معلوماتو لپاره زنګ یا WhatsApp وکړئ.":"برای اتصال جدید، قیمت‌ها و معلومات تخنیکی تماس یا واتساپ بگیرید.",
+   "📞 د اړیکې شمېرې":"📞 شماره‌های تماس","د بیو او معلوماتو دفتر":"دفتر قیمت‌ها و معلومات","📍 زموږ پته":"📍 آدرس ما",
+   "څلورلارې شهرک، سید جمال‌الدین افغان":"چهارراهی شهرک، سید جمال‌الدین افغان","کابل، افغانستان":"کابل، افغانستان",
+   "د انټرنېټ د پوښښ، نصب او موجودو بستو د معلومولو لپاره له موږ سره اړیکه ونیسئ.":"برای آگاهی از پوشش اینترنت، نصب و بسته‌های موجود با ما تماس بگیرید.",
+   "همدا اوس پیغام واستوئ":"همین حالا پیام بفرستید","ټول حقونه خوندي دي.":"تمام حقوق محفوظ است."
+  },
+  en: {
+   "کورپاڼه":"Home","زموږ خدمتونه":"Services","د انټرنېټ بستې":"Internet Packages","اړیکه":"Contact",
+   "نامحدود وای‌فای":"Unlimited Wi-Fi","له Multi Link سره تل آنلاین اوسئ! چټک، ثابت او باوري انټرنېټ د کور، دفتر، زده‌کړو، ویډیوګانو او آنلاین لوبو لپاره.":"Stay online with Multi Link! Fast, stable and reliable internet for home, office, education, videos and online gaming.",
+   "WhatsApp پیغام واستوئ":"Message on WhatsApp","بستې وګورئ ↓":"View Packages ↓","د اړیکې او خدمت ملاتړ":"Support & Service","نامحدود ډاونلوډ او اپلوډ*":"Unlimited Download & Upload*","چټک انټرنېټ":"Fast Internet","ثابت اتصال":"Stable Connection",
+   "ولې Multi Link غوره کړئ؟":"Why Choose Multi Link?","ستاسو د ورځنیو انټرنېټي اړتیاوو لپاره مناسب خدمتونه":"Services for your everyday internet needs",
+   "لوړ سرعت":"High Speed","د ورځني کار، زده‌کړو او تفریح لپاره چټک اتصال.":"Fast connection for work, study and entertainment.",
+   "نامحدود استعمال":"Unlimited Use","د اعلان له مخې نامحدود ډاونلوډ او اپلوډ.":"Unlimited download and upload as advertised.",
+   "د کور او دفتر لپاره":"Home & Office","د کورنۍ او کاري چاپېریال د انټرنېټ اړتیاوې.":"Internet for family and work environments.",
+   "پراخ پوښښ":"Wide Coverage","د خدمت د پوښښ او نصب د امکان لپاره اړیکه ونیسئ.":"Contact us to check service coverage and installation.",
+   "زموږ د انټرنېټ بستې":"Our Internet Packages","د بلاکونو او کورونو لپاره جلا بستې او قیمتونه":"Separate packages and prices for blocks and homes",
+   "د بلاکونو او شهرکونو بستې":"Blocks & Townships Packages","د بلاکونو لپاره ځانګړي قیمتونه":"Special prices for blocks",
+   "انفرادی بستی":"Individual Packages","د کورونو لپاره ځانګړي قیمتونه":"Special prices for homes",
+   "دا بسته وغواړئ":"Request This Package","افغانۍ":"AFN","د نصب فیس: ۵۰۰ افغانۍ —  د اعلانونو له مخې. د اوسنیو بیو او موجودیت په اړه له دفتر سره تایید وکړئ.":"Installation fee: 500 AFN — as advertised. Confirm current prices and availability with the office.",
+   "یادونه: د بلاکونو او شهرکونو بستې له استوګنیزو کورونو سره جلا دي. د نصب، پوښښ او وروستیو شرایطو لپاره له Multi Link سره اړیکه ونیسئ.":"Note: Block/township packages differ from residential home packages. Contact Multi Link for installation, coverage and current terms.",
+   "له موږ سره اړیکه ونیسئ":"Contact Us","د نوې وصلونې، بیو او تخنیکي معلوماتو لپاره زنګ یا WhatsApp وکړئ.":"Call or WhatsApp us for new connections, prices and technical information.",
+   "📞 د اړیکې شمېرې":"📞 Contact Numbers","د بیو او معلوماتو دفتر":"Prices & Information Office","📍 زموږ پته":"📍 Our Address",
+   "څلورلارې شهرک، سید جمال‌الدین افغان":"Charahi Shahrak, Sayed Jamaluddin Afghan","کابل، افغانستان":"Kabul, Afghanistan",
+   "د انټرنېټ د پوښښ، نصب او موجودو بستو د معلومولو لپاره له موږ سره اړیکه ونیسئ.":"Contact us to check internet coverage, installation and available packages.",
+   "همدا اوس پیغام واستوئ":"Send a Message Now","ټول حقونه خوندي دي.":"All rights reserved."
+  }
+ };
+ const originalNodes = [];
+ const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+ let node;
+ while ((node = walker.nextNode())) originalNodes.push({node, original: node.nodeValue});
+ function setLanguage(lang) {
+   document.documentElement.lang = lang === "ps" ? "ps" : lang;
+   document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+   originalNodes.forEach(({node, original}) => {
+     const trimmed = original.trim();
+     const translated = translations[lang] && translations[lang][trimmed];
+     if (translated) node.nodeValue = original.replace(trimmed, translated);
+     else node.nodeValue = original;
+   });
+   document.body.dataset.language = lang;
+   localStorage.setItem("multilink-language", lang);
+ }
+ const languageSelect = document.getElementById("languageSelect");
+ languageSelect.addEventListener("change", e => setLanguage(e.target.value));
+ const savedLanguage = localStorage.getItem("multilink-language") || "ps";
+ languageSelect.value = savedLanguage; setLanguage(savedLanguage);
+
+ const panel = document.getElementById("adminPanel");
+ const login = document.getElementById("adminLogin");
+ const dashboard = document.getElementById("adminDashboard");
+ const packageGrids = [...document.querySelectorAll(".package-grid")];
+ const defaults = packageGrids.map(grid => [...grid.querySelectorAll(".package")].map(card => ({
+   speed: card.querySelector(".speed").childNodes[0].textContent.trim(),
+   price: card.querySelector(".price").childNodes[0].textContent.trim().replace(/,/g,""),
+   group: grid.previousElementSibling?.textContent.includes("انفرادی") ? "home" : "block"
+ }))).flat();
+ let packages = JSON.parse(localStorage.getItem("multilink-packages") || "null") || defaults;
+ const save = () => localStorage.setItem("multilink-packages", JSON.stringify(packages));
+ function renderPackages() {
+   packageGrids.forEach((grid, i) => {
+     const group = i === 0 ? "block" : "home";
+     grid.innerHTML = "";
+     packages.filter(p => p.group === group).forEach(p => {
+       const card = document.createElement("article"); card.className = "package";
+       card.innerHTML = `<div class="speed"></div><div class="price"></div><a class="btn btn-blue" target="_blank" rel="noopener">دا بسته وغواړئ</a>`;
+       card.querySelector(".speed").innerHTML = `${Number(p.speed)} <span class="unit">Mbps</span>`;
+       card.querySelector(".price").innerHTML = `${Number(p.price).toLocaleString()} <small>افغانۍ</small>`;
+       card.querySelector("a").href = "https://wa.me/93788206206?text=" + encodeURIComponent(`سلام، د ${p.speed}Mbps بستې په اړه معلومات غواړم.`);
+       grid.appendChild(card);
+     });
+   });
+ }
+ function renderAdminList() {
+   const list = document.getElementById("adminPackageList"); list.innerHTML = "";
+   packages.forEach((p, i) => {
+     const row = document.createElement("div"); row.className = "admin-package";
+     const info = document.createElement("div"); info.textContent = `${p.speed} Mbps — ${Number(p.price).toLocaleString()} AFN`;
+     const sub = document.createElement("small"); sub.textContent = p.group === "block" ? "Blocks / Townships" : "Individual / Home"; info.appendChild(sub);
+     const actions = document.createElement("div"); actions.className = "admin-actions";
+     const edit = document.createElement("button"); edit.className = "admin-btn"; edit.textContent = "Edit";
+     edit.onclick = () => { const s=prompt("Speed (Mbps):",p.speed); if(s===null)return; const pr=prompt("Price (AFN):",p.price); if(pr===null)return; if(Number(s)>0 && Number(pr)>=0){packages[i]={...p,speed:Number(s),price:Number(pr)};save();renderPackages();renderAdminList();}};
+     const del = document.createElement("button"); del.className = "admin-btn danger"; del.textContent = "Delete";
+     del.onclick = () => { if(confirm("Delete this package?")){packages.splice(i,1);save();renderPackages();renderAdminList();}};
+     actions.append(edit,del); row.append(info,actions); list.appendChild(row);
+   });
+ }
+ document.getElementById("openAdmin").onclick = () => { panel.classList.add("show"); };
+ document.getElementById("closeAdmin").onclick = () => panel.classList.remove("show");
+ panel.addEventListener("click", e => { if(e.target===panel) panel.classList.remove("show"); });
+ document.getElementById("loginButton").onclick = async () => {
+   const entered = document.getElementById("adminPassword").value;
+   const bytes = new TextEncoder().encode(entered);
+   const digest = await crypto.subtle.digest("SHA-256", bytes);
+   const hash = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2,"0")).join("");
+   if(hash === "e5e53c784d5d49de1cabb6e904bf3380026aadcb9769775a268dd304dd9aa2df"){
+     login.hidden=true; dashboard.hidden=false; renderAdminList();
+     document.getElementById("adminPassword").value="";
+   } else {
+     document.getElementById("adminPassword").value="";
+     alert("Incorrect password");
+   }
+ };
+ document.getElementById("addPackage").onclick = () => {
+   const speed=Number(document.getElementById("newSpeed").value), price=Number(document.getElementById("newPrice").value), group=document.getElementById("newGroup").value;
+   if(!speed || speed<1 || !Number.isFinite(price) || price<0){alert("Enter a valid speed and price.");return;}
+   packages.push({speed,price,group});save();renderPackages();renderAdminList();
+   document.getElementById("newSpeed").value="";document.getElementById("newPrice").value="";
+ };
+ document.getElementById("logoutAdmin").onclick = () => {dashboard.hidden=true;login.hidden=false;document.getElementById("adminPassword").value="";};
+ renderPackages();
+})();
+</script>
+
+</body></html>
